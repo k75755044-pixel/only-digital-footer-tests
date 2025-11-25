@@ -1,0 +1,11 @@
+# var1= 'Hello'
+# print(var1)
+# print(dir(var1))
+# print(var1.upper())
+# var_1=input()
+# var_2=int(input())
+# print(f'Фильму {var_1} в 2024 исполнится {2024-var_2}' )
+a=int(input())
+b=int(input())
+c=int(input())
+print(f'У пользователя в наличии {a} рублей, за них он может получить {b} долларов или {c} евро')
